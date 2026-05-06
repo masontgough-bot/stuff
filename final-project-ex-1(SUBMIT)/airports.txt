@@ -1,0 +1,9 @@
+SanFrancisco
+NewYork
+RioDeJaneiro
+Paris
+Johannesburg
+Moscow
+Sydney
+Tokyo
+Beijing
